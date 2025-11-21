@@ -1,5 +1,5 @@
 {
-  "name": "sistema-productos",
+  "name": "productos",
   "version": "1.0.0",
   "description": "Proyecto con capas: presentacion, logica y datos usando archivo TXT",
   "main": "presentacion/app.js",
