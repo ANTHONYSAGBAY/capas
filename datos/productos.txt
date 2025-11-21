@@ -1,0 +1,4 @@
+mango,0.5,0.575
+pera,5,5.75
+xicama,5,5.75
+computadora,1432,1646.8
